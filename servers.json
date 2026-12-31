@@ -1,5 +1,9 @@
 {
-    "servers": [
+  "servers": [
+    {
+      "name": "nhp",
+      "address": "https://nhpserver.onrender.com"
+    },
         {
             "name": "SideStore",
             "address": "https://ani.sidestore.io",

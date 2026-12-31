@@ -2,7 +2,8 @@
   "servers": [
     {
       "name": "nhp",
-      "address": "https://nhpserver.onrender.com"
+      "address": "https://nhpserver.onrender.com",
+      "kind": 0,
     },
         {
             "name": "SideStore",
